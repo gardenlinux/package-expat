@@ -1,10 +1,9 @@
 pkg=expat
-version_orig=2.10.0
-version="${version_orig}-1"
+version_orig=2.11.0
+version="${version_orig}-2"
 version_suffix="gl0+bp2150"
 
 echo "deb-src https://deb.debian.org/debian testing main" > /etc/apt/sources.list.d/testing.list
 apt-get update
 
 apt_src ${pkg}=${version}
-import_upstream_patches upstream_patches
